@@ -6,110 +6,88 @@
 
 body {
   font-family: Arial, sans-serif;
-  background-color: #f4f4f4;
-  color: #333;
+  background-color: white;
+  color: black;
+  line-height: 1.4;
 }
 
 .login-container {
+  width: 90%;
   max-width: 400px;
-  margin: 100px auto;
+  margin: 50px auto;
   padding: 20px;
-  background: white;
-  border-radius: 8px;
-  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border: 1px solid #ccc;
   text-align: center;
 }
 
 .logo {
-  width: 100px;
-  margin-bottom: 20px;
+  width: 80px;
+  margin-bottom: 15px;
 }
 
 .login-container h2 {
   margin-bottom: 20px;
-  color: #2c3e50;
+  font-size: 18px;
 }
 
 .login-container input {
   width: 100%;
-  padding: 10px;
-  margin: 10px 0;
-  border: 1px solid #ddd;
-  border-radius: 4px;
+  padding: 8px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
 }
 
 .login-container button {
   width: 100%;
   padding: 10px;
-  background: #3498db;
+  background: #0066cc;
   color: white;
   border: none;
-  border-radius: 4px;
+  margin-top: 10px;
   cursor: pointer;
-}
-
-.login-container button:hover {
-  background: #2980b9;
 }
 
 .error {
   color: red;
   margin-top: 10px;
+  font-size: 14px;
 }
 
 header {
-  background: #2c3e50;
+  background: #0066cc;
   color: white;
-  padding: 15px 20px;
+  padding: 10px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  position: relative;
-}
-
-.header-center {
-  position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
 }
 
 header .logo {
-  width: 80px;
-  height: auto;
+  width: 60px;
 }
 
 .usuario-info {
   display: flex;
   align-items: center;
-  gap: 15px;
-  margin-left: auto;
+  gap: 10px;
 }
 
 #btnSalir {
-  padding: 8px 15px;
-  background: #e74c3c;
+  padding: 6px 12px;
+  background: #cc0000;
   color: white;
   border: none;
-  border-radius: 4px;
   cursor: pointer;
 }
 
-#btnSalir:hover {
-  background: #c0392b;
-}
-
 main {
-  padding: 20px;
-  max-width: 1200px;
-  margin: 0 auto;
+  padding: 15px;
 }
 
 section {
-  margin-bottom: 20px;
-  padding: 15px;
-  background: white;
-  border-radius: 8px;
-  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #ccc;
 }
 
 label {
@@ -120,15 +98,12 @@ label {
 
 select {
   width: 100%;
-  padding: 8px;
-  border: 1px solid #ddd;
-  border-radius: 4px;
+  padding: 6px;
+  border: 1px solid #ccc;
 }
 
-#infoAprendiz {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 10px;
+#infoAprendiz p {
+  margin: 5px 0;
 }
 
 table {
@@ -138,16 +113,11 @@ table {
 }
 
 th, td {
-  padding: 10px;
+  padding: 8px;
   text-align: left;
-  border-bottom: 1px solid #ddd;
+  border: 1px solid #ccc;
 }
 
 th {
-  background: #f8f9fa;
-  font-weight: bold;
-}
-
-tr:hover {
-  background: #f5f5f5;
+  background: #f0f0f0;
 }
