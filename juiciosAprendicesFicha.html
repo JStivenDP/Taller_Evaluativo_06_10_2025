@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juicios Aprendices - ADSO</title>
+  <link rel="stylesheet" href="./css/app.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="header-center">
+      <img src="./imagenes/logoSena.png" alt="Logo SENA" class="logo">
+    </div>
+    <div class="usuario-info">
+      <span id="nombreUsuario"></span>
+      <button id="btnSalir">Salir</button>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <label for="selectFicha">Seleccione la ficha:</label>
+      <select id="selectFicha">
+        <option value="">--Seleccione--</option>
+      </select>
+    </section>
+
+    <section>
+      <label for="selectAprendiz">Seleccione el aprendiz:</label>
+      <select id="selectAprendiz">
+        <option value="">--Seleccione--</option>
+      </select>
+    </section>
+
+    <section id="infoAprendiz">
+      <h3>Información del Aprendiz</h3>
+      <p><strong>Nombre:</strong> <span id="nombreAprendiz"></span></p>
+      <p><strong>Estado:</strong> <span id="estadoAprendiz"></span></p>
+      <p><strong>Juicios Aprobados:</strong> <span id="aprobados"></span></p>
+      <p><strong>Por Evaluar:</strong> <span id="porEvaluar"></span></p>
+    </section>
+
+    <section>
+      <h3>Resultados de Aprendizaje</h3>
+      <table id="tablaJuicios">
+        <thead>
+          <tr>
+            <th>Competencia</th>
+            <th>Resultado</th>
+            <th>Juicio</th>
+            <th>Fecha</th>
+            <th>Hora</th>
+            <th>Instructor</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>

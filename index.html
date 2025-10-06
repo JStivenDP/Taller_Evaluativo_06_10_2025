@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ingreso - Juicios ADSO</title>
+  <link rel="stylesheet" href="./css/app.css">
+  <script type="module" src="./js/validarIngreso.js" defer></script>
+</head>
+<body>
+  <div class="login-container">
+    <img src="./imagenes/logoSena.png" alt="Logo SENA" class="logo">
+    <h2>Ingreso al sistema de Juicios ADSO</h2>
+    <form id="formLogin">
+      <input type="text" id="usuario" placeholder="Nombre de usuario" required>
+      <input type="password" id="contrasena" placeholder="Contraseña" required>
+      <button type="submit">Ingresar</button>
+    </form>
+    <p id="mensajeError" class="error"></p>
+  </div>
+</body>
+</html>
