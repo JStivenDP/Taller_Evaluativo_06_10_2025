@@ -8,7 +8,6 @@ if (!usuario) {
 }
 
 document.getElementById("nombreUsuario").textContent = `Usuario: ${usuario}`;
-
 const selectFicha = document.getElementById("selectFicha");
 const selectAprendiz = document.getElementById("selectAprendiz");
 const tablaBody = document.querySelector("#tablaJuicios tbody");
